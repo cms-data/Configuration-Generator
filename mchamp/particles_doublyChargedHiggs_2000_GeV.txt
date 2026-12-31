@@ -1,0 +1,13 @@
+# H++ and H--: lifetime and decay products come from the generator, the decay entries below are only a fallback (c tau 50 cm)
+Block MASS   #
+#  PDG code   mass                 particle
+        17   2000.0  #  ~HIP6
+       -17   2000.0  #  ~HIPbar6
+Block       
+
+DECAY 17 3.94654E-16
+ 1.0 2 13 13
+#
+DECAY -17 3.94654E-16
+ 1.0 2 -13 -13
+#
